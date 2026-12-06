@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:11:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:44:29 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>ヘグセス米国防長官、日本の防衛費増を期待「自国の利害に見合った責任を」</title>
+      <link>https://www.yomiuri.co.jp/world/20261206-GYT1T00034/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261206-GYT1T00034/</guid>
+      <description>【読売新聞】 【ワシントン＝栗山紘尚】ヘグセス米国防長官は５日、西部カリフォルニア州で開かれた国防関連会合で演説し、「日本が自国の利害に見合った責任を果たすことを期待している。それは防衛費の増額を意味する」と述べた。日本政府が年内に</description>
+      <pubDate>Sun, 06 Dec 2026 00:49:00 GMT</pubDate>
     </item>
     <item>
       <title>米軍Ｆ１６戦闘機の墜落、イラン軍報道官「別のＦ１６による誤射」と発表…情報が錯綜</title>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261205-GYT1T00240/</guid>
       <description>【読売新聞】 【ワシントン＝栗山紘尚】米国のトランプ大統領は４日、米議会上院の公聴会に出席した米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（ＣＥＯ）について、「犯罪的な要素は一切見当たらなかった」と述べ、改めて擁護した</description>
       <pubDate>Sat, 05 Dec 2026 09:44:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>虚偽情報拡散が発端か…分離独立運動続くインドネシア・パプア地方で暴動、６２人死亡</title>
-      <link>https://www.yomiuri.co.jp/world/20261205-GYT1T00235/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261205-GYT1T00235/</guid>
-      <description>【読売新聞】 【ジャカルタ＝作田総輝】インドネシア警察当局は４日、分離独立運動が続くニューギニア島西部のパプア地方で１２月初旬に暴動が起き、これまでに６２人が死亡したと発表した。当局は虚偽情報の拡散が暴動の発端になったとみている。</description>
-      <pubDate>Sat, 05 Dec 2026 09:33:00 GMT</pubDate>
     </item>
     <item>
       <title>北京日本人学校が創立５０周年、生徒ら「日中友好の架け橋となれるようできること積み重ねる」</title>
@@ -117,6 +117,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261205-GYT1T00284/</guid>
       <description>【読売新聞】 【ワシントン＝栗山紘尚】米国のトランプ大統領は４日、空席となっている大統領報道官にマイク・ウォルツ国連大使を起用するとＳＮＳで発表した。２０２７年１月１日に就任するという。ウォルツ氏は、第２次トランプ政権で国家安全保障</description>
       <pubDate>Sat, 05 Dec 2026 13:10:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>虚偽情報拡散が発端か…分離独立運動続くインドネシア・パプア地方で暴動、６２人死亡</title>
+      <link>https://www.yomiuri.co.jp/world/20261205-GYT1T00235/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261205-GYT1T00235/</guid>
+      <description>【読売新聞】 【ジャカルタ＝作田総輝】インドネシア警察当局は４日、分離独立運動が続くニューギニア島西部のパプア地方で１２月初旬に暴動が起き、これまでに６２人が死亡したと発表した。当局は虚偽情報の拡散が暴動の発端になったとみている。</description>
+      <pubDate>Sat, 05 Dec 2026 09:33:00 GMT</pubDate>
     </item>
     <item>
       <title>中国福建省のトンネル内でトレーラーから出火、運転手は避難…後続のバス乗客ら２６人死亡</title>
@@ -250,13 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261204-GYT1T00035/</guid>
       <description>【読売新聞】</description>
       <pubDate>Thu, 03 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ベネズエラ大統領選挙で野党統一候補だった元外交官が帰国…前政権の圧力受け、スペインに亡命</title>
-      <link>https://www.yomiuri.co.jp/world/20261204-GYT1T00143/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261204-GYT1T00143/</guid>
-      <description>【読売新聞】 南米ベネズエラで、２０２４年の大統領選に野党連合の統一候補として出馬した元外交官のエドムンド・ゴンサレス氏が３日夜、亡命先のスペインから帰国した。首都カラカスの空港で出迎えた野党指導者マリア・マチャド氏がＳＮＳへの投稿</description>
-      <pubDate>Fri, 04 Dec 2026 04:25:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
