@@ -5,13 +5,27 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:09:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:15:50 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>韓国通商交渉本部長、ＣＰＴＰＰ加盟は「進むべき道」…日韓は「非常に緊密な協力関係構築しなければ」とも</title>
+      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00368/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00368/</guid>
+      <description>【読売新聞】 【ソウル＝仲川高志】韓国産業通商省の 朴正城 （ パクジョンソン ） 通商交渉本部長が８日、ソウルで一部の外国メディアの取材に応じた。加盟申請を検討する「包括的及び先進的な環太平洋経済連携協定（ＣＰＴＰＰ）」について「</description>
+      <pubDate>Wed, 09 Dec 2026 12:40:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>米朝対話の再開可能性「短期的にはかなり低い」、クルックス駐韓英国大使…北朝鮮に「急ぐ誘因あまりない」</title>
+      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00316/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00316/</guid>
+      <description>【読売新聞】 【ソウル＝仲川高志】コリン・クルックス駐韓英国大使は７日、ソウルで開かれた討論会で「（米朝対話が）再開される可能性は短期的にみるとかなり低い」と見解を示した。 クルックス氏は職業外交官で、２０１８年１２月から２１年１</description>
+      <pubDate>Wed, 09 Dec 2026 11:20:00 GMT</pubDate>
     </item>
     <item>
       <title>「１６歳未満のＳＮＳ禁止」イギリスで規制案、従わない企業には巨額の罰金…「次々再生」「中毒性」問題視</title>
@@ -33,20 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00322/</guid>
       <description>【読売新聞】 パキスタンのアタウラ・タラル情報放送相は８日、アフガニスタン南西部ニムルズ州で空爆を行ったとＳＮＳで明らかにした。パキスタン南西部バルチスタン州で発生した鉱山関連施設への襲撃を巡り、関与したテロリストの拠点を攻撃し、３</description>
       <pubDate>Wed, 09 Dec 2026 09:53:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>北朝鮮が「日本海に向け飛翔体」、韓国軍も発表</title>
-      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00288/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00288/</guid>
-      <description>【読売新聞】 【ソウル＝杉木雄斗】韓国軍は９日午後、北朝鮮が日本海に向けて飛翔体を発射したと発表した。</description>
-      <pubDate>Wed, 09 Dec 2026 08:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ロシア、陸自上富良野駐屯地へのミサイル配備計画は「容認できない」…実行なら「対抗措置」警告も</title>
-      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00241/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00241/</guid>
-      <description>【読売新聞】 ロシア外務省は８日、陸上自衛隊上富良野駐屯地（北海道）に「最新の中距離ミサイルシステム」を配備する日本政府の計画を容認できないとして、在ロシア日本大使館に抗議したと発表した。計画が実行されれば、「対抗措置を講じざるを得</description>
-      <pubDate>Wed, 09 Dec 2026 07:10:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -89,6 +89,20 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>北朝鮮が「日本海に向け飛翔体」、韓国軍も発表</title>
+      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00288/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00288/</guid>
+      <description>【読売新聞】 【ソウル＝杉木雄斗】韓国軍は９日午後、北朝鮮が日本海に向けて飛翔体を発射したと発表した。</description>
+      <pubDate>Wed, 09 Dec 2026 08:04:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ロシア、陸自上富良野駐屯地へのミサイル配備計画は「容認できない」…実行なら「対抗措置」警告も</title>
+      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00241/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00241/</guid>
+      <description>【読売新聞】 ロシア外務省は８日、陸上自衛隊上富良野駐屯地（北海道）に「最新の中距離ミサイルシステム」を配備する日本政府の計画を容認できないとして、在ロシア日本大使館に抗議したと発表した。計画が実行されれば、「対抗措置を講じざるを得</description>
+      <pubDate>Wed, 09 Dec 2026 07:10:00 GMT</pubDate>
     </item>
     <item>
       <title>米特使ら、ロシア側と欧州の安全保障体制について協議…クシュナー氏「クリスマスまでに実現したい」</title>
@@ -243,20 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261208-GYT1T00075/</guid>
       <description>【読売新聞】 英ＢＢＣが６日、ミュージシャンのケヴィン・ゴドレイさんの死去を報じた。８１歳だった。 英バンド「１０ｃｃ」のメンバーとして活躍。バンドは１９７５年に英国のチャートで首位を記録した「アイム・ノット・イン・ラヴ」などをヒッ</description>
       <pubDate>Tue, 08 Dec 2026 00:44:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>反ネタニヤフ結集へ信任投票で「賭け」…アイゼンコット氏、多数派に至らず</title>
-      <link>https://www.yomiuri.co.jp/world/20261208-GYT1T00052/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261208-GYT1T00052/</guid>
-      <description>【読売新聞】 【エルサレム＝水野翔太】イスラエルの最大野党「ヤシャル」のガディ・アイゼンコット党首が大統領に組閣すると報告したのは、多数派を確実にしていない中での「賭け」といえる。国会の信任投票で首相に選ばれ、新政権を樹立できるか予</description>
-      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>中国軍、「世界一流」へ先端技術アピール…航空ショーにステルス無人機やＡＩ支援システム</title>
-      <link>https://www.yomiuri.co.jp/world/20261208-GYT1T00047/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261208-GYT1T00047/</guid>
-      <description>【読売新聞】 【北京＝東慶一郎】中国空軍などが主催する航空ショー「第１６回中国国際航空宇宙博覧会」が７日、広東省珠海で開幕した。中国メディアによると、最新のステルス戦闘機や早期警戒機に加え、中国軍が力を入れる無人兵器やＡＩ（人工知能</description>
-      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
