@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:00:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:57:16 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>米誌タイムの「今年の人」にアンソロピックのダリオ・アモデイＣＥＯ…ＡＩ業界から２年連続選出</title>
+      <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00057/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00057/</guid>
+      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米誌タイムは１０日、毎年恒例の「パーソン・オブ・ザ・イヤー（今年の人）」に、ＡＩ（人工知能）開発企業アンソロピックのダリオ・アモデイ最高経営責任者（ＣＥＯ）を選んだと発表した。昨年はＡＩ関連企</description>
+      <pubDate>Thu, 10 Dec 2026 19:08:00 GMT</pubDate>
     </item>
     <item>
       <title>［深層ＮＥＷＳ］中国の軍主催航空ショー、「欧米の武器が買えない国には魅力的」…小原凡司氏</title>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00387/</guid>
       <description>【読売新聞】 ロシアのプーチン大統領は１０日、モスクワ市内で開かれた年末恒例の記者会見と国民との直接対話の合同イベントに参加した。プーチン氏は露軍によるウクライナ東部ドネツク州の完全制圧は「必然的なものだ」と述べ、ウクライナが同州の</description>
       <pubDate>Thu, 10 Dec 2026 12:47:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>低水準続く香港「報道の自由度」、前年下回る…取材中に警察などの妨害は約半数「ある」</title>
-      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00320/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00320/</guid>
-      <description>【読売新聞】 香港記者協会は１０日、香港のメディア関係者を対象にした「報道の自由度」調査の結果を発表した。報道の自由度を示す指数は１００点満点で２８・１点と、前年を０・８ポイント下回った。背景には、メディアが香港政府を批判しにくくな</description>
-      <pubDate>Thu, 10 Dec 2026 09:54:00 GMT</pubDate>
     </item>
     <item>
       <title>トランプ政権はウクライナの勝利「望んでいない」とゼレンスキー氏、ルビオ国務長官「恩知らず」</title>
@@ -89,6 +89,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>低水準続く香港「報道の自由度」、前年下回る…取材中に警察などの妨害は約半数「ある」</title>
+      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00320/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00320/</guid>
+      <description>【読売新聞】 香港記者協会は１０日、香港のメディア関係者を対象にした「報道の自由度」調査の結果を発表した。報道の自由度を示す指数は１００点満点で２８・１点と、前年を０・８ポイント下回った。背景には、メディアが香港政府を批判しにくくな</description>
+      <pubDate>Thu, 10 Dec 2026 09:54:00 GMT</pubDate>
     </item>
     <item>
       <title>ＡＩリスク管理へ米中が予備的協議、ルビオ国務長官「協力できる分野もある」…協議継続の考え</title>
@@ -250,13 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00322/</guid>
       <description>【読売新聞】 パキスタンのアタウラ・タラル情報放送相は８日、アフガニスタン南西部ニムルズ州で空爆を行ったとＳＮＳで明らかにした。パキスタン南西部バルチスタン州で発生した鉱山関連施設への襲撃を巡り、関与したテロリストの拠点を攻撃し、３</description>
       <pubDate>Wed, 09 Dec 2026 09:53:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>中露が「日本の再武装の企て断固阻止」で一致、国際社会で「日本の評価」下げる狙いか</title>
-      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00311/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00311/</guid>
-      <description>【読売新聞】 【北京＝東慶一郎】中国の 王毅 （ ワンイー ） 外相（共産党政治局員）とロシアのセルゲイ・ショイグ安全保障会議書記が８日、北京で会談した。中国外務省によると、双方は「第２次大戦後の国際秩序を守り、日本の再武装の企てを</description>
-      <pubDate>Wed, 09 Dec 2026 09:15:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
