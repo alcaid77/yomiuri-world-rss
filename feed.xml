@@ -5,13 +5,27 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:16:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:11:42 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>ロシア軍参謀総長、プーチン氏に侵略状況を報告…ウクライナ側「戦果を数十倍に誇張」と否定</title>
+      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00187/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00187/</guid>
+      <description>【読売新聞】 ロシア大統領府によると、ワレリー・ゲラシモフ露軍参謀総長は９日、モスクワでプーチン大統領にウクライナ侵略の状況を報告した。ゲラシモフ氏は南部ザポリージャ州の８５％以上を制圧し、州都ザポリージャの市街地まで２キロ・メート</description>
+      <pubDate>Thu, 10 Dec 2026 04:20:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>オーストラリア、ＳＮＳ禁止法巡り初の制裁金…「ティックトック」運営企業が資料提出応じず</title>
+      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00181/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00181/</guid>
+      <description>【読売新聞】 オーストラリアの規制当局は９日、１６歳未満の子供のＳＮＳ利用を禁止する法律が求める、安全対策に関する資料提出に応じなかったとして、動画共有アプリ「ティックトック」の運営企業に対し、３６万４０００豪ドル（約３９００万円）</description>
+      <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ノーベル平和賞のピレイ氏、ＩＣＣ「我々が支えなければ」…受賞は「トランプ氏に対する勝利」</title>
@@ -33,20 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00107/</guid>
       <description>【読売新聞】 【ワシントン＝上村健太】国際刑事裁判所（ＩＣＣ）が締約国会議で「非加盟国との対話強化」を含む決議を採択したことについて、米国務省当局者は８日、読売新聞の取材に対し、「米国民が脅威にさらされなくなるまで、米国はＩＣＣを解</description>
       <pubDate>Thu, 10 Dec 2026 00:40:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>中国干ばつ対策、無人機で人工降雨に注力…降水量累計１６７７億トン増加の実績誇示も</title>
-      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00026/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00026/</guid>
-      <description>【読売新聞】 中国が、食料安全保障を目的とした干ばつ対策のため、人工的に雨を降らせる態勢の整備に力を入れている。広東省珠海で開催中の航空ショー「第１６回中国国際航空宇宙博覧会」では、人工降雨にも使用できる無人機を披露した。 戦闘機な</description>
-      <pubDate>Wed, 09 Dec 2026 19:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>比国防相「中国の工作活動に毎日対処」…ルソン島沖でも活発化「範囲が広がっている」</title>
-      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00029/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00029/</guid>
-      <description>【読売新聞】 【ハノイ＝竹内駿平】フィリピンのギルベルト・テオドロ国防相は９日、読売新聞のインタビューに対し、東・南シナ海で威圧的な行動を強める中国について「不安定化や紛争の主な要因だ」と断じ、強い警戒感を示した。中国はフィリピンと</description>
-      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -89,6 +89,20 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>中国干ばつ対策、無人機で人工降雨に注力…降水量累計１６７７億トン増加の実績誇示も</title>
+      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00026/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00026/</guid>
+      <description>【読売新聞】 中国が、食料安全保障を目的とした干ばつ対策のため、人工的に雨を降らせる態勢の整備に力を入れている。広東省珠海で開催中の航空ショー「第１６回中国国際航空宇宙博覧会」では、人工降雨にも使用できる無人機を披露した。 戦闘機な</description>
+      <pubDate>Wed, 09 Dec 2026 19:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>比国防相「中国の工作活動に毎日対処」…ルソン島沖でも活発化「範囲が広がっている」</title>
+      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00029/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00029/</guid>
+      <description>【読売新聞】 【ハノイ＝竹内駿平】フィリピンのギルベルト・テオドロ国防相は９日、読売新聞のインタビューに対し、東・南シナ海で威圧的な行動を強める中国について「不安定化や紛争の主な要因だ」と断じ、強い警戒感を示した。中国はフィリピンと</description>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
     </item>
     <item>
       <title>独「極右政党」議員が州首相就任、排他公約に懸念広がる…移民収容拡充や障害児教育見直し</title>
@@ -241,20 +255,6 @@
       <title>ミャンマーへ１４５０人送還 マレーシア</title>
       <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00057/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00057/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Tue, 08 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>［異国ログ］つかない「既読」</title>
-      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00056/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00056/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Tue, 08 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>フアン氏説明に矛盾 経営陣 「取引停止すべき、伝えた」 エヌビディア</title>
-      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00058/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00058/</guid>
       <description>【読売新聞】</description>
       <pubDate>Tue, 08 Dec 2026 20:00:00 GMT</pubDate>
     </item>
