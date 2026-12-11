@@ -5,13 +5,27 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:04:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:21:35 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>中国人移民が地下鉄で暴行受け死亡、トランプ大統領が習主席と電話会談…遺族の訪米手続き進める</title>
+      <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00134/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00134/</guid>
+      <description>【読売新聞】 【ワシントン＝阿部真司、ニューヨーク＝大月美佳】米国のトランプ大統領は１０日に出席した会合で、中国人移民が暴行され死亡した事件を巡り、中国の 習近平 （ シージンピン ） 国家主席と電話会談し、遺族の訪米手続きを進めた</description>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>エヌビディア、所有権保持したまま顧客提供の仕組み導入へ…フアンＣＥＯが中国人女性との不倫「重大な過ち」</title>
+      <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00108/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00108/</guid>
+      <description>【読売新聞】 【ワシントン＝上村健太、ニューヨーク＝木瀬武】米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（ＣＥＯ）は１０日、米下院情報特別委員会による非公開の聴取に臨んだ。製品が不正輸出されるのを防ぐため、同社が所有権</description>
+      <pubDate>Fri, 11 Dec 2026 07:05:00 GMT</pubDate>
     </item>
     <item>
       <title>イスラエルで４年ぶり政権交代、退陣のネタニヤフ氏「すぐに元通りに直す」…アイゼンコット首相の新政権発足</title>
@@ -33,20 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00061/</guid>
       <description>【読売新聞】 【エルサレム＝水野翔太】イスラエル国会（定数１２０）で１０日夜（日本時間１１日未明）、最大野党「ヤシャル」のガディ・アイゼンコット党首が組閣した連立政権に対する信任投票が行われ、賛成多数で承認された。アイゼンコット氏が</description>
       <pubDate>Thu, 10 Dec 2026 20:25:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>米タイム誌「今年の人」、２年連続でＡＩ業界から…アンソロピックのアモデイＣＥＯ「世界変える開発競争主導」</title>
-      <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00090/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00090/</guid>
-      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米誌タイムは１０日、毎年恒例の「パーソン・オブ・ザ・イヤー（今年の人）」に、ＡＩ（人工知能）開発企業アンソロピックのダリオ・アモデイ最高経営責任者（ＣＥＯ）を選んだと発表した。昨年はＡＩ関連企</description>
-      <pubDate>Fri, 11 Dec 2026 01:32:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>米誌タイムの「今年の人」にアンソロピックのダリオ・アモデイＣＥＯ…ＡＩ業界から２年連続選出</title>
-      <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00057/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00057/</guid>
-      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米誌タイムは１０日、毎年恒例の「パーソン・オブ・ザ・イヤー（今年の人）」に、ＡＩ（人工知能）開発企業アンソロピックのダリオ・アモデイ最高経営責任者（ＣＥＯ）を選んだと発表した。昨年はＡＩ関連企</description>
-      <pubDate>Thu, 10 Dec 2026 19:08:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -91,6 +91,13 @@
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
     </item>
     <item>
+      <title>米タイム誌「今年の人」、２年連続でＡＩ業界から…アンソロピックのアモデイＣＥＯ「世界変える開発競争主導」</title>
+      <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00090/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00090/</guid>
+      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米誌タイムは１０日、毎年恒例の「パーソン・オブ・ザ・イヤー（今年の人）」に、ＡＩ（人工知能）開発企業アンソロピックのダリオ・アモデイ最高経営責任者（ＣＥＯ）を選んだと発表した。昨年はＡＩ関連企</description>
+      <pubDate>Fri, 11 Dec 2026 01:32:00 GMT</pubDate>
+    </item>
+    <item>
       <title>道新記者勾留 長引く懸念…露報道官「スパイ容疑の証拠通知」</title>
       <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00054/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00054/</guid>
@@ -117,6 +124,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00037/</guid>
       <description>【読売新聞】</description>
       <pubDate>Thu, 10 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>米誌タイムの「今年の人」にアンソロピックのダリオ・アモデイＣＥＯ…ＡＩ業界から２年連続選出</title>
+      <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00057/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00057/</guid>
+      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米誌タイムは１０日、毎年恒例の「パーソン・オブ・ザ・イヤー（今年の人）」に、ＡＩ（人工知能）開発企業アンソロピックのダリオ・アモデイ最高経営責任者（ＣＥＯ）を選んだと発表した。昨年はＡＩ関連企</description>
+      <pubDate>Thu, 10 Dec 2026 19:08:00 GMT</pubDate>
     </item>
     <item>
       <title>［深層ＮＥＷＳ］中国の軍主催航空ショー、「欧米の武器が買えない国には魅力的」…小原凡司氏</title>
@@ -241,20 +255,6 @@
       <title>一部幹部 中国協力者か メガスピード 複数が継続的接触…米報道</title>
       <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00025/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00025/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>米「急進左派本命」上院選へ オカシオコルテス氏 大統領選は見送り</title>
-      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00024/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00024/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>［スキャナー］ウクライナが対露戦線拡大、黒海以外でも攻撃…戦禍飛び火懸念し欧州は自制呼びかけ</title>
-      <link>https://www.yomiuri.co.jp/world/20261209-GYT1T00420/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261209-GYT1T00420/</guid>
       <description>【読売新聞】</description>
       <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
     </item>
