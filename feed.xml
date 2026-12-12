@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:33:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:44:41 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>米中首脳会議はＧ２０最終日に「少人数の夕食会」「台本がない会合になる」とホワイトハウス</title>
+      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00059/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00059/</guid>
+      <description>【読売新聞】 【ワシントン＝向井ゆう子、阿部真司】米ホワイトハウスは１２日、米国のトランプ大統領が米東部時間１５日（日本時間１６日）に中国の 習近平 （ シージンピン ） 国家主席と会談すると明らかにした。フロリダ州で開かれる主要２</description>
+      <pubDate>Sat, 12 Dec 2026 17:36:00 GMT</pubDate>
     </item>
     <item>
       <title>米国が拘束していたロシア国営テレビ特派員を解放、今後国外退去処分となる見通し</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261212-GYT1T00260/</guid>
       <description>【読売新聞】 英ＢＢＣは１１日、ナイジェリア、エチオピア、ガーナ、ザンビア、フィジー、スリランカの６か国の出入国管理システムに欠陥があり、パスポート情報など数百万人分の個人情報が外部から閲覧可能な状態だったと報じた。英国のヘンリー王</description>
       <pubDate>Sat, 12 Dec 2026 09:45:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>米ミルウォーキーのモスク駐車場で銃撃、１人死亡…容疑者はインターネットでライブ配信か</title>
-      <link>https://www.yomiuri.co.jp/world/20261212-GYT1T00270/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261212-GYT1T00270/</guid>
-      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米中西部ウィスコンシン州ミルウォーキーで１１日、１９歳の男がモスク（イスラム礼拝所）の駐車場で発砲し、１人が死亡、１人が負傷した。男は銃撃を目撃した人物に撃たれ、搬送先の病院で死亡した。 地元</description>
-      <pubDate>Sat, 12 Dec 2026 09:59:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -89,6 +89,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>米ミルウォーキーのモスク駐車場で銃撃、１人死亡…容疑者はインターネットでライブ配信か</title>
+      <link>https://www.yomiuri.co.jp/world/20261212-GYT1T00270/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261212-GYT1T00270/</guid>
+      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米中西部ウィスコンシン州ミルウォーキーで１１日、１９歳の男がモスク（イスラム礼拝所）の駐車場で発砲し、１人が死亡、１人が負傷した。男は銃撃を目撃した人物に撃たれ、搬送先の病院で死亡した。 地元</description>
+      <pubDate>Sat, 12 Dec 2026 09:59:00 GMT</pubDate>
     </item>
     <item>
       <title>米主要メディア、パンチくん急死を相次いで報道…「カリスマ的なサル」「人々に希望与えた」</title>
@@ -250,13 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00506/</guid>
       <description>【読売新聞】 【オスロ＝上杉洋司】今年のノーベル平和賞の授賞式が１０日、ノルウェーのオスロで開かれ、南アフリカ出身の元国際刑事裁判所（ＩＣＣ）判事、ナバネセム・ピレイ氏（８５）にメダルと賞状が贈られた。賞金は１２００万スウェーデン・</description>
       <pubDate>Thu, 10 Dec 2026 14:48:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ドネツク州の主導権、プーチン氏「我々の手にある」と強調…ウクライナ側は「誇張」と否定</title>
-      <link>https://www.yomiuri.co.jp/world/20261210-GYT1T00387/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261210-GYT1T00387/</guid>
-      <description>【読売新聞】 ロシアのプーチン大統領は１０日、モスクワ市内で開かれた年末恒例の記者会見と国民との直接対話の合同イベントに参加した。プーチン氏は露軍によるウクライナ東部ドネツク州の完全制圧は「必然的なものだ」と述べ、ウクライナが同州の</description>
-      <pubDate>Thu, 10 Dec 2026 12:47:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
