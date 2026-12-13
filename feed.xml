@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:30:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:51:43 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>米上院がつなぎ予算可決、政府機関の閉鎖は回避へ…来年３月１９日までの資金確保</title>
+      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00126/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00126/</guid>
+      <description>【読売新聞】 【ワシントン＝栗山紘尚】米議会上院は１１日、来年３月１９日までの政府資金を確保するつなぎ予算案を賛成多数で可決した。下院は既に可決しており、トランプ米大統領の署名を経て成立する。予算切れに伴う政府機関の閉鎖は回避される</description>
+      <pubDate>Sun, 13 Dec 2026 09:14:00 GMT</pubDate>
     </item>
     <item>
       <title>「グローバリズムの時代終わった」「米国第一主義が成果」…バンス氏演説、左派伸長に危機感・次期大統領選に布石か</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00098/</guid>
       <description>【読売新聞】 【上海＝吉岡みゆき】旧日本軍による「南京事件」（１９３７年）から８９年となった１３日、中国が制定した「国家哀悼日」の記念行事が南京市の「南京大虐殺記念館」で行われた。 国営新華社通信によると、 劉国中 （ リウグオジ</description>
       <pubDate>Sun, 13 Dec 2026 05:21:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ｇ２０サミットにプーチン氏がオンライン参加、ゼレンスキー氏招かず…トランプ氏「Ｇ２０のメンバーではない」</title>
-      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00096/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00096/</guid>
-      <description>【読売新聞】 【マイアミ＝橋本潤也】トランプ米大統領は１２日、米南部フロリダ州マイアミで１４、１５日に開かれる主要２０か国・地域首脳会議（Ｇ２０サミット）に関し、ロシアのプーチン大統領がオンラインで参加すると明らかにした。同州で記者</description>
-      <pubDate>Sun, 13 Dec 2026 04:42:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -89,6 +89,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ｇ２０サミットにプーチン氏がオンライン参加、ゼレンスキー氏招かず…トランプ氏「Ｇ２０のメンバーではない」</title>
+      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00096/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00096/</guid>
+      <description>【読売新聞】 【マイアミ＝橋本潤也】トランプ米大統領は１２日、米南部フロリダ州マイアミで１４、１５日に開かれる主要２０か国・地域首脳会議（Ｇ２０サミット）に関し、ロシアのプーチン大統領がオンラインで参加すると明らかにした。同州で記者</description>
+      <pubDate>Sun, 13 Dec 2026 04:42:00 GMT</pubDate>
     </item>
     <item>
       <title>習近平氏がＧ２０サミット出席のため北京を出発、王毅外相ら同行…トランプ氏との４回目会談は１５日</title>
@@ -250,13 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00345/</guid>
       <description>【読売新聞】 南米ペルーで７月、故アルベルト・フジモリ元大統領の長女で日系３世のケイコ・フジモリ大統領（５１）が就任した。左翼ゲリラを強権で抑え込んだ父の「負の遺産」の清算が課題だ。 中南米には明治時代以降、日本の人口増や農村部の貧</description>
       <pubDate>Fri, 11 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>コカ・コーラのロシア事業資産は一時管理対象外…プーチン大統領「トランプ氏は対応を約束した」</title>
-      <link>https://www.yomiuri.co.jp/world/20261211-GYT1T00263/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261211-GYT1T00263/</guid>
-      <description>【読売新聞】 ロシアのプーチン大統領は１０日、外国企業がロシアで展開する事業を露側の一時管理下に移す措置に関し、米国のトランプ大統領から最近、米飲料大手コカ・コーラを対象としないよう要請され、同意したことを明らかにした。モスクワで開</description>
-      <pubDate>Fri, 11 Dec 2026 10:54:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
