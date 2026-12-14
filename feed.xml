@@ -5,7 +5,7 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:51:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:41:38 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
@@ -14,7 +14,14 @@
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
     </item>
     <item>
-      <title>Ｇ２０サミット出席のプーチン氏、ウクライナでの軍事行動「侵攻ではない」</title>
+      <title>Ｇ２０サミットの記念写真撮影、中国・習近平氏はトランプ大統領の隣に</title>
+      <link>https://www.yomiuri.co.jp/world/20261215-GYT1T00061/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00061/</guid>
+      <description>【読売新聞】 【マイアミ（米フロリダ州）＝向井ゆう子】１４日に米フロリダ州マイアミで開幕した主要２０か国・地域首脳会議（Ｇ２０サミット）の記念写真撮影で、中国の 習近平 （ シージンピン ） 国家首席は、最前列で米国のトランプ大統領</description>
+      <pubDate>Mon, 14 Dec 2026 19:50:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>プーチン氏、ウクライナでの軍事行動「侵攻ではない」…Ｇ２０サミットにオンラインで出席</title>
       <link>https://www.yomiuri.co.jp/world/20261215-GYT1T00058/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00058/</guid>
       <description>【読売新聞】 ウクライナへの侵略を続けるロシアのプーチン大統領は１４日、米フロリダ州マイアミで開幕した主要２０か国・地域首脳会議（Ｇ２０サミット）にオンラインで出席し、演説した。ウクライナにおける露軍の軍事行動を「侵攻ではない」と主</description>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00054/</guid>
       <description>【読売新聞】 【マイアミ（米フロリダ州）＝坂本幸信】トランプ米大統領は１４日開幕した主要２０か国・地域首脳会議（Ｇ２０サミット）で、「イランの核兵器保有は決して許されない」と述べ、各国・地域に対イラン軍事作戦への理解を求めた。ロシア</description>
       <pubDate>Mon, 14 Dec 2026 18:55:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>中国・習近平氏がＧ２０サミットで演説「貿易不均衡の対処方法、人為的な取引制限ではない」…貿易摩擦の解消図る</title>
-      <link>https://www.yomiuri.co.jp/world/20261215-GYT1T00050/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00050/</guid>
-      <description>【読売新聞】 【マイアミ（米フロリダ州）＝照沼亮介】中国の 習近平 （ シージンピン ） 国家主席は１４日、主要２０か国・地域（Ｇ２０）首脳会議で演説し、「貿易不均衡への正しい対処方法は人為的に貿易取引を制限することではなく、互恵的</description>
-      <pubDate>Mon, 14 Dec 2026 18:47:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -89,6 +89,41 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ハマス襲撃 検証委設置 イスラエル…前政権の責任追及へ</title>
+      <link>https://www.yomiuri.co.jp/world/20261215-GYT1T00030/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00030/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>工場爆発 死者１４人に セルビア 消火活動続く</title>
+      <link>https://www.yomiuri.co.jp/world/20261215-GYT1T00039/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00039/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>習氏、米と「対等」演出 Ｇ２０…共産党大会へ権威強化</title>
+      <link>https://www.yomiuri.co.jp/world/20261215-GYT1T00031/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00031/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>中国在留邦人 不安続く 判決内容 公表されず…アステラス社員帰国</title>
+      <link>https://www.yomiuri.co.jp/world/20261215-GYT1T00033/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00033/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>中国・習近平氏がＧ２０サミットで演説「貿易不均衡の対処方法、人為的な取引制限ではない」…貿易摩擦の解消図る</title>
+      <link>https://www.yomiuri.co.jp/world/20261215-GYT1T00050/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261215-GYT1T00050/</guid>
+      <description>【読売新聞】 【マイアミ（米フロリダ州）＝照沼亮介】中国の 習近平 （ シージンピン ） 国家主席は１４日、主要２０か国・地域（Ｇ２０）首脳会議で演説し、「貿易不均衡への正しい対処方法は人為的に貿易取引を制限することではなく、互恵的</description>
+      <pubDate>Mon, 14 Dec 2026 18:47:00 GMT</pubDate>
     </item>
     <item>
       <title>Ｇ２０サミットにプーチン大統領参加、英バーナム首相はウクライナ侵略終結を迫る</title>
@@ -222,41 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261214-GYT1T00006/</guid>
       <description>【読売新聞】 【マイアミ＝向井ゆう子】米ＣＮＮニュースは１３日、米国のトランプ大統領と中国の 習近平 （ シージンピン ） 国家首席の１５日の首脳会談は、トランプ氏のフロリダ州パームビーチの別荘「マール・ア・ラーゴ」で開催されると報</description>
       <pubDate>Sun, 13 Dec 2026 20:06:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>中国の習近平主席がマイアミ到着、今年４回目の米中首脳会談へ…トランプ氏の出迎えなし</title>
-      <link>https://www.yomiuri.co.jp/world/20261214-GYT1T00004/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261214-GYT1T00004/</guid>
-      <description>【読売新聞】 【マイアミ＝照沼亮介】中国国営新華社通信は１３日、 習近平 （ シージンピン ） 国家主席が米フロリダ州マイアミで開かれる主要２０か国・地域首脳会議（Ｇ２０サミット）に出席するため、専用機でマイアミに到着したと報じた。</description>
-      <pubDate>Sun, 13 Dec 2026 18:03:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ネタニヤフ氏「新政権速やかに打倒」、過去２度首相に返り咲き…汚職疑惑で有罪なら政治生命絶たれる恐れも</title>
-      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00011/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00011/</guid>
-      <description>【読売新聞】 【エルサレム＝水野翔太】イスラエルでアイゼンコット政権が発足し、歴代最長の通算１９年首相を務めたベンヤミン・ネタニヤフ氏は首相の座を追われた。過去に２度、首相に返り咲いたように今回も早期復権を狙っているが、自身の汚職疑</description>
-      <pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>「安定化」目指す米中首脳、「エヌビディア」が新たな火種に…Ｇ２０に合わせ今年４回目の会談予定</title>
-      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00033/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00033/</guid>
-      <description>【読売新聞】 【ワシントン＝向井ゆう子、北京＝東慶一郎】米国のトランプ大統領と中国の 習近平 （ シージンピン ） 国家主席は１４～１５日の主要２０か国・地域首脳会議（Ｇ２０サミット）に合わせて、今年４回目となる対面会談を行う予定だ</description>
-      <pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>米上院がつなぎ予算可決、政府機関の閉鎖は回避へ…来年３月１９日までの資金確保</title>
-      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00126/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00126/</guid>
-      <description>【読売新聞】 【ワシントン＝栗山紘尚】米議会上院は１１日、来年３月１９日までの政府資金を確保するつなぎ予算案を賛成多数で可決した。下院は既に可決しており、トランプ米大統領の署名を経て成立する。予算切れに伴う政府機関の閉鎖は回避される</description>
-      <pubDate>Sun, 13 Dec 2026 09:14:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>「グローバリズムの時代終わった」「米国第一主義が成果」…バンス氏演説、左派伸長に危機感・次期大統領選に布石か</title>
-      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00111/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00111/</guid>
-      <description>【読売新聞】 【マイアミ＝橋本潤也】米国のバンス副大統領は１２日、米南部フロリダ州マイアミ近郊で開かれた会合で演説し、トランプ政権が掲げた「米国第一主義」が成果を挙げていると主張し、「グローバリズムの時代は終わった」と訴えた。その上</description>
-      <pubDate>Sun, 13 Dec 2026 08:13:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
