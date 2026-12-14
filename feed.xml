@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:24:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:02:07 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>ロシア国防省、ウクライナがクリスマスを祝う時期の一時停戦発表…「全域で無人機攻撃も完全停止する」</title>
+      <link>https://www.yomiuri.co.jp/world/20261214-GYT1T00498/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261214-GYT1T00498/</guid>
+      <description>【読売新聞】 ロシア国防省は１４日、２４日から２６日にかけて実質２日間、ウクライナに対する攻撃を一時停止するとＳＮＳで発表した。露軍最高司令官のプーチン大統領の決定としている。ウクライナがクリスマスを祝う時期で、米国のトランプ大統領</description>
+      <pubDate>Mon, 14 Dec 2026 14:24:00 GMT</pubDate>
     </item>
     <item>
       <title>トランプ氏はロシア寄り姿勢鮮明、Ｇ２０に呼ばれなかったゼレンスキー氏は招待国首脳と相次ぎ電話会談し代弁依頼</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261214-GYT1T00331/</guid>
       <description>【読売新聞】 中国国営新華社通信によると、甘粛省白銀で１４日朝、マグニチュード（Ｍ）５・８の地震があった。甘粛省と、隣接する寧夏回族自治区で、少なくとも６２人が死亡、１４２人が負傷した。 主要２０か国・地域首脳会議（Ｇ２０サミット</description>
       <pubDate>Mon, 14 Dec 2026 08:55:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>米国で「アジア系」住民標的のヘイトクライム急増、ＮＹ地下鉄での中国人暴行死で恐怖広がり全米で抗議活動</title>
-      <link>https://www.yomiuri.co.jp/world/20261214-GYT1T00274/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261214-GYT1T00274/</guid>
-      <description>【読売新聞】 【ニューヨーク＝大月美佳、ワシントン＝中根圭一】米ニューヨークの地下鉄で中国人移民の男性が少年ら３人に暴行され、死亡した事件を受け、全米で抗議活動が広がっている。米国では２０２０年の新型コロナウイルス感染拡大後、アジア</description>
-      <pubDate>Mon, 14 Dec 2026 06:00:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -96,6 +96,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261214-GYT1T00329/</guid>
       <description>【読売新聞】 【ソウル＝杉木雄斗】北朝鮮の朝鮮中央通信は１２日、 金正植 （ キムジョンシク ） 朝鮮労働党第１副部長が、陸上自衛隊上富良野駐屯地（北海道）に配備されたミサイルを巡り、配備地域を「重要な標的」に指定すると表明したと伝</description>
       <pubDate>Mon, 14 Dec 2026 08:50:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>米国で「アジア系」住民標的のヘイトクライム急増、ＮＹ地下鉄での中国人暴行死で恐怖広がり全米で抗議活動</title>
+      <link>https://www.yomiuri.co.jp/world/20261214-GYT1T00274/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261214-GYT1T00274/</guid>
+      <description>【読売新聞】 【ニューヨーク＝大月美佳、ワシントン＝中根圭一】米ニューヨークの地下鉄で中国人移民の男性が少年ら３人に暴行され、死亡した事件を受け、全米で抗議活動が広がっている。米国では２０２０年の新型コロナウイルス感染拡大後、アジア</description>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 GMT</pubDate>
     </item>
     <item>
       <title>カナダのポール・マーティン元首相死去、８８歳…Ｇ２０創設を主導した「Ｇ２０の父」</title>
@@ -250,13 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00061/</guid>
       <description>【読売新聞】 【ニューヨーク＝山本貴徳】インドのモディ首相は１２日、訪問先のカナダの首都オタワでカーニー首相と会談し、包括的な経済連携協定（ＥＰＡ）の交渉が妥結したと発表した。２０２７年の正式署名を目指す。トランプ米政権の高関税政策</description>
       <pubDate>Sun, 13 Dec 2026 00:25:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ＡＩ分野の新たな規制導入には「慎重に対応」、Ｇ２０サミット首脳宣言で明記の方針</title>
-      <link>https://www.yomiuri.co.jp/world/20261213-GYT1T00006/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261213-GYT1T00006/</guid>
-      <description>【読売新聞】 【ワシントン＝栗山紘尚、阿部真司】主要２０か国・地域首脳会議（Ｇ２０サミット）が１４～１５日に米フロリダ州マイアミで開かれる。採択を目指す首脳宣言のうち、ＡＩ（人工知能）分野では技術革新とリスク対応の両立を図り、新たな</description>
-      <pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
