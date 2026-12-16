@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:08:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:00:42 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>中国が台湾めぐるトランプ氏発言発表、頼政権への打撃意図か…米は公表せず実際のやりとりが焦点に</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00082/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00082/</guid>
+      <description>【読売新聞】 【マイアミ（米フロリダ州）＝向井ゆう子、北京＝東慶一郎】１５日に米フロリダ州マイアミで開かれた米中首脳会談で、中国が「台湾の指導者の考えや行動を支持しない」とするトランプ米大統領の「発言」を発表したのは、台湾の 頼清徳</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
     </item>
     <item>
       <title>イスラエルがシリア駐留の国連軍に誤砲撃、ネパール人兵士ら４人死亡…アイゼンコット首相が遺憾の意もシリアは非難</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00327/</guid>
       <description>【読売新聞】 パレスチナ自治政府のワリード・シアム駐日常駐総代表部大使が１６日、東京都内で記者会見した。イスラエルのガディ・アイゼンコット新政権について「前政権とは異なる新しい道を歩み続けることを願う」と述べ、パレスチナ自治区ガザの</description>
       <pubDate>Wed, 16 Dec 2026 13:43:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>クーデター前のミャンマーの若者たちの姿、「東京ドキュメンタリー映画祭」で１８日上映…軍政下で拘束された映像作家・久保田徹さん</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00322/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00322/</guid>
-      <description>【読売新聞】 軍政下のミャンマーで拘束された経験を持つ映像作家・久保田徹さん（３０）の映像作品が１８日、東京都内で開催中の「東京ドキュメンタリー映画祭」で特別上映される。国軍によるクーデター前に、民族間の対立を音楽で解消しようと奮闘</description>
-      <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -91,6 +91,83 @@
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
     </item>
     <item>
+      <title>トランプ回廊、拡大宣言 中央アジア～トルコ 貿易活性化へ物流網</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00065/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00065/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>北、ミサイル数発</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00052/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00052/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>貿易や鉱物、連携枠組み…ブラジル・カナダ・メキシコ</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00053/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00053/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ｇ２０宣言、中露へ配慮 多国間協調を軽視</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00055/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00055/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>中国、米と会談継続狙い…川島真・東大教授（東アジア国際関係史）</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00054/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00054/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>独首相の露批判、評価…戦っているのはナチスでない</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00059/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00059/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>「ドラル宣言」の要旨</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00018/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00018/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>習氏と「親密」腐心 トランプ氏、事実上の主賓扱い</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00013/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00013/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>米中首脳会談の要旨</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00016/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00016/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>米中会談分析 「大国外交」に傾斜…中国総局長 中川孝之</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00004/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00004/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>トランプ氏の記者会見要旨</title>
+      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00020/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00020/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>習近平国家主席、帰国の途に…アメリカでＧ２０サミットに参加</title>
       <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00038/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00038/</guid>
@@ -103,6 +180,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00326/</guid>
       <description>【読売新聞】 【バンコク＝米山理紗】タイの首都バンコクで１６日、ワチラロンコン国王の母で、昨年１０月に９３歳で死去したシリキット前王妃の葬儀が始まった。各国要人も出席し、日本からは秋篠宮ご夫妻が参列された。 １６日は朝から、ひつぎを</description>
       <pubDate>Wed, 16 Dec 2026 13:38:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>クーデター前のミャンマーの若者たちの姿、「東京ドキュメンタリー映画祭」で１８日上映…軍政下で拘束された映像作家・久保田徹さん</title>
+      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00322/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00322/</guid>
+      <description>【読売新聞】 軍政下のミャンマーで拘束された経験を持つ映像作家・久保田徹さん（３０）の映像作品が１８日、東京都内で開催中の「東京ドキュメンタリー映画祭」で特別上映される。国軍によるクーデター前に、民族間の対立を音楽で解消しようと奮闘</description>
+      <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
     </item>
     <item>
       <title>「トランプ回廊」拡大目指し、中央アジアやコーカサス地方の貿易活性化へ物流網整備…宣言署名</title>
@@ -173,90 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00161/</guid>
       <description>【読売新聞】 【マイアミ＝土居宏之】高市首相は１５日（日本時間１６日）、Ｇ２０サミットの会場で中国の 習近平 （ シージンピン ） 国家主席と立ち話を交わした。中国・甘粛省で起きた地震について意見交換した。両首脳の立ち話は、台湾有事</description>
       <pubDate>Wed, 16 Dec 2026 02:48:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>米中首脳が今年４回目の対面会談、「貿易戦争」の休戦期限延長やＡＩ安全策を議論か</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00147/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00147/</guid>
-      <description>【読売新聞】 【マイアミ＝向井ゆう子、照沼亮介】米国のトランプ大統領と中国の 習近平 （ シージンピン ） 国家主席は１５日夜（日本時間１６日午前）、米マイアミで会談した。対面会談は今年４回目で、関税措置や重要鉱物の輸出規制を巡る米</description>
-      <pubDate>Wed, 16 Dec 2026 02:12:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏「習近平主席が好きだ」、２日連続で隣の席の特別扱い「おかげで世の中はずっと安全になった」</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00130/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00130/</guid>
-      <description>【読売新聞】 【マイアミ＝栗山紘尚】米フロリダ州マイアミで１４～１５日に開かれた主要２０か国・地域首脳会議（Ｇ２０サミット）では、トランプ米大統領が中国の 習近平 （ シージンピン ） 国家主席を特別扱いする場面が目立った。全体会合</description>
-      <pubDate>Wed, 16 Dec 2026 01:45:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>バンス米副大統領やルビオ国務長官、ロシア外相と談笑する写真が波紋…元駐露大使「恥ずかしい」と批判</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00079/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00079/</guid>
-      <description>【読売新聞】 【マイアミ＝上村健太】米マイアミで開かれていた主要２０か国・地域首脳会議（Ｇ２０サミット）を巡り、米国のバンス副大統領やルビオ国務長官がロシアのラブロフ外相と談笑する写真をロシアが公開し、波紋を呼んでいる。 写真はロシ</description>
-      <pubDate>Tue, 15 Dec 2026 20:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>トランプ関税に反発のブラジル・カナダ・メキシコ、貿易や重要鉱物など６分野での協力枠組みで合意</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00118/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00118/</guid>
-      <description>【読売新聞】 【リオデジャネイロ＝南部さやか】ブラジルとカナダ、メキシコの３か国首脳は１５日、米フロリダ州マイアミで開かれた主要２０か国・地域（Ｇ２０）首脳会議にあわせて会談し、貿易や重要鉱物など６分野で連携するため、新たな協力の枠</description>
-      <pubDate>Wed, 16 Dec 2026 00:28:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>トランプ大統領と習近平主席、会談開始…Ｇ２０サミット終了後の米フロリダ州マイアミで</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00104/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00104/</guid>
-      <description>【読売新聞】 【マイアミ（米フロリダ州）＝照沼亮介】中国国営新華社通信は１５日、米国のトランプ大統領と中国の 習近平 （ シージンピン ） 国家主席が、米フロリダ州マイアミで会談を始めたと報じた。</description>
-      <pubDate>Tue, 15 Dec 2026 23:58:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ｇ２０「トランプ流おもてなし」、夕食会に世界的歌手・土産はゴルフセット…一族経営の会場に批判も</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00039/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00039/</guid>
-      <description>【読売新聞】 【マイアミ（米フロリダ州）＝上村健太】米フロリダ州マイアミで１４日に開幕した主要２０か国・地域首脳会議（Ｇ２０サミット）は、トランプ米大統領流の「おもてなし」が際だった。派手な演出を好むトランプ氏には、前例にとらわれな</description>
-      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏、米中会談では「ＡＩ安全策が最も重要な話題になる」</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00096/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00096/</guid>
-      <description>【読売新聞】 【マイアミ＝向井ゆう子】米国のトランプ大統領は１５日、米フロリダ州マイアミで記者会見を開き、同日夕に予定される中国の 習近平 （ シージンピン ） 国家主席との会談では、ＡＩ（人工知能）を巡る安全策が「最も重要な話題と</description>
-      <pubDate>Tue, 15 Dec 2026 22:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ＮＹタイムズスクエアの年越し行事「ボールドロップ」の舞台、観光施設に…展望デッキや疑似体験施設</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00091/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00091/</guid>
-      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米ニューヨークのタイムズスクエアで、大みそかに巨大なボールを降下させるビル「ワン・タイムズスクエア」が観光施設に生まれ変わった。１５日、外国メディアに公開された。 ビルは１９０４年、米紙ニュー</description>
-      <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏、中央アジアで「トランプ回廊」拡大目指す宣言署名…中露への対抗問われ「重要な側面だ」</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00089/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00089/</guid>
-      <description>【読売新聞】 【マイアミ＝栗山紘尚】米国のトランプ大統領は１５日、中央アジアや南コーカサス地方の貿易を活性化させるため、物流網整備に関する宣言に署名した。輸送路計画「トランプ回廊」の拡大を目指すもので、地域におけるロシアや中国の影響</description>
-      <pubDate>Tue, 15 Dec 2026 21:31:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ｇ２０サミット閉幕、「ドラル宣言」で中国念頭に「不要な輸出規制の回避」盛り込まれる</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00078/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00078/</guid>
-      <description>【読売新聞】 【マイアミ＝栗山紘尚】主要２０か国・地域首脳会議（Ｇ２０サミット）は１５日、米フロリダ州マイアミで２日間の日程を終えて閉幕した。 米ホワイトハウスが発表した「ドラル宣言」では、重要鉱物の輸出規制を強化する中国を念頭に、</description>
-      <pubDate>Tue, 15 Dec 2026 20:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ＡＩ推進 米と温度差…Ｇ２０ 各国首脳、規制訴え</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00064/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00064/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>工場爆発「すべて失った」 セルビア 住民６０００人避難生活</title>
-      <link>https://www.yomiuri.co.jp/world/20261216-GYT1T00045/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261216-GYT1T00045/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
