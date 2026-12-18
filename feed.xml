@@ -5,7 +5,7 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:21:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:59:01 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261218-GYT1T00321/</guid>
       <description>【読売新聞】 【ロンドン＝工藤武人】正体不明の芸術家バンクシーは１６日、自身のインスタグラムで「オフィス・パーティー」と題した新作を公表した。スマイルマークが付いた黄色い熱気球が電柱をなぎ倒し、人々が逃げる様子を描いた。意図は不明だ</description>
       <pubDate>Fri, 18 Dec 2026 12:41:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>インフレ懸念でロシア中央銀行、政策金利を年１４％で維持…３会合連続の据え置き</title>
+      <link>https://www.yomiuri.co.jp/world/20261218-GYT1T00380/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261218-GYT1T00380/</guid>
+      <description>【読売新聞】 【ロンドン＝市川大輔】ロシア中央銀行は１８日、金融政策に関する会合を開き、政策金利を年１４％で維持した。３会合連続の据え置きとなる。物価上昇（インフレ）率が高まっており、景気をてこ入れする利下げには踏み切らなかった。</description>
+      <pubDate>Fri, 18 Dec 2026 13:53:00 GMT</pubDate>
     </item>
     <item>
       <title>バーナム英首相、貴族院廃止の考え「国を代表するものではない」…公選制の新たな上院への移行目指す</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261218-GYT1T00251/</guid>
       <description>【読売新聞】 【ワシントン＝栗山紘尚】米上下両院は１７日、少女らの人身取引罪などで起訴された米実業家ジェフリー・エプスタイン氏（勾留中に死亡）の関連資料を巡り、追加開示を徹底させる法案を再可決した。トランプ米大統領が１６日に拒否権を</description>
       <pubDate>Fri, 18 Dec 2026 08:43:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>エヌビディアＣＥＯと不倫関係、アリス氏を「近く起訴」か…米商務長官が見通し示す「密輸に関与」</title>
-      <link>https://www.yomiuri.co.jp/world/20261218-GYT1T00239/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261218-GYT1T00239/</guid>
-      <description>【読売新聞】 【ワシントン＝上村健太】米国のラトニック商務長官は１７日、米半導体大手エヌビディアの先端半導体を巡り、中国への密輸に関与した疑いで、アリス・フアン氏が「近く起訴される」との見通しを示した。アリス氏は同社のジェンスン・フ</description>
-      <pubDate>Fri, 18 Dec 2026 07:40:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -89,6 +89,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>エヌビディアＣＥＯと不倫関係、アリス氏を「近く起訴」か…米商務長官が見通し示す「密輸に関与」</title>
+      <link>https://www.yomiuri.co.jp/world/20261218-GYT1T00239/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261218-GYT1T00239/</guid>
+      <description>【読売新聞】 【ワシントン＝上村健太】米国のラトニック商務長官は１７日、米半導体大手エヌビディアの先端半導体を巡り、中国への密輸に関与した疑いで、アリス・フアン氏が「近く起訴される」との見通しを示した。アリス氏は同社のジェンスン・フ</description>
+      <pubDate>Fri, 18 Dec 2026 07:40:00 GMT</pubDate>
     </item>
     <item>
       <title>ロシア、クリスマスなどに合わせた一時停戦を黒海にも適用へ…ウクライナ側も攻撃行わないこと条件</title>
@@ -248,13 +255,6 @@
       <title>貿易や鉱物、連携枠組み…ブラジル・カナダ・メキシコ</title>
       <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00053/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00053/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>中国、米と会談継続狙い…川島真・東大教授（東アジア国際関係史）</title>
-      <link>https://www.yomiuri.co.jp/world/20261217-GYT1T00054/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261217-GYT1T00054/</guid>
       <description>【読売新聞】</description>
       <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
     </item>
