@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:50:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:22:25 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>「君の瞳に恋してる」フランキー・ヴァリさん死去、９２歳…「フォー・シーズンズ」リードボーカル</title>
+      <link>https://www.yomiuri.co.jp/world/20261221-GYT1T00251/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261221-GYT1T00251/</guid>
+      <description>【読売新聞】 【ロサンゼルス＝増田知基】米歌手のフランキー・ヴァリさんが２０日、死去した。９２歳だった。遺族らが発表した。 ニュージャージー州出身。１９６０年代に一世を 風靡 （ ふうび ） した米ボーカルグループ「フォー・シーズ</description>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
     </item>
     <item>
       <title>「クリミア大橋」鉄道橋、ウクライナ軍が攻撃成功と発表…輸送が完全に停止していると強調</title>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261221-GYT1T00119/</guid>
       <description>【読売新聞】 レバノンの首都ベイルートで２０日、親イランの政治・軍事組織「ヒズボラ」支持者による大規模な反政府デモが行われ、ＡＦＰ通信は治安筋の情報として約２０万人が参加したと報じた。レバノン政府とヒズボラの対立は深まっており、混乱</description>
       <pubDate>Mon, 21 Dec 2026 02:51:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>人口の７割がテント生活送るガザ、相次ぐ洪水で１６万張りが水没…支援物資の搬入拡大へ</title>
-      <link>https://www.yomiuri.co.jp/world/20261221-GYT1T00056/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261221-GYT1T00056/</guid>
-      <description>【読売新聞】 【エルサレム＝水野翔太】雨期に入ったパレスチナ自治区ガザで洪水が相次いで発生し、テント生活の避難民を苦しめている。イスラエルのガディ・アイゼンコット政権は支援物資のガザへの搬入を拡大する方針だ。 「路地からテントに濁流</description>
-      <pubDate>Mon, 21 Dec 2026 00:15:00 GMT</pubDate>
     </item>
     <item>
       <title>ウクライナがクリミア大橋再攻撃か…道路橋が一部崩落、一時停戦前に破壊試みている可能性</title>
@@ -89,6 +89,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>人口の７割がテント生活送るガザ、相次ぐ洪水で１６万張りが水没…支援物資の搬入拡大へ</title>
+      <link>https://www.yomiuri.co.jp/world/20261221-GYT1T00056/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261221-GYT1T00056/</guid>
+      <description>【読売新聞】 【エルサレム＝水野翔太】雨期に入ったパレスチナ自治区ガザで洪水が相次いで発生し、テント生活の避難民を苦しめている。イスラエルのガディ・アイゼンコット政権は支援物資のガザへの搬入を拡大する方針だ。 「路地からテントに濁流</description>
+      <pubDate>Mon, 21 Dec 2026 00:15:00 GMT</pubDate>
     </item>
     <item>
       <title>アメリカの移民、７２年ぶり「流出超過」に…労働力不足や消費減速を懸念の声高まる</title>
@@ -250,13 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261218-GYT1T00380/</guid>
       <description>【読売新聞】 【ロンドン＝市川大輔】ロシア中央銀行は１８日、金融政策に関する会合を開き、政策金利を年１４％で維持した。３会合連続の据え置きとなる。物価上昇（インフレ）率が高まっており、景気をてこ入れする利下げには踏み切らなかった。</description>
       <pubDate>Fri, 18 Dec 2026 13:53:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>バンクシー、インスタで意図不明な新作「オフィス・パーティー」公表…「最高傑作の一つだ」との見方も</title>
-      <link>https://www.yomiuri.co.jp/world/20261218-GYT1T00321/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261218-GYT1T00321/</guid>
-      <description>【読売新聞】 【ロンドン＝工藤武人】正体不明の芸術家バンクシーは１６日、自身のインスタグラムで「オフィス・パーティー」と題した新作を公表した。スマイルマークが付いた黄色い熱気球が電柱をなぎ倒し、人々が逃げる様子を描いた。意図は不明だ</description>
-      <pubDate>Fri, 18 Dec 2026 12:41:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
