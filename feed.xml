@@ -5,13 +5,27 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:29:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:11:11 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>「大法院長の弾劾訴追は与党の司法介入」…ソウル大で抗議集会、２３日には全国３０大学の合同デモも</title>
+      <link>https://www.yomiuri.co.jp/world/20261223-GYT1T00009/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261223-GYT1T00009/</guid>
+      <description>【読売新聞】 【ソウル＝杉木雄斗】韓国の チョ喜大 （ チョヒデ ） 大法院長（最高裁長官）に対する国会での 弾劾 （ だんがい ） 訴追をめぐり、ソウル大学で２２日、抗議集会が開かれた。弾劾は与党による司法介入だとして反対する学生</description>
+      <pubDate>Tue, 22 Dec 2026 15:32:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ウクライナが自国開発した弾道ミサイル、ロシア軍の施設に命中成功…ゼレンスキー氏「１００％有効な攻撃」</title>
+      <link>https://www.yomiuri.co.jp/world/20261222-GYT1T00440/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261222-GYT1T00440/</guid>
+      <description>【読売新聞】 ウクライナのウォロディミル・ゼレンスキー大統領は２２日、ＳＮＳの投稿で、自国で開発した弾道ミサイルでロシア軍の施設を攻撃し、初めて命中したと発表した。着弾したとする動画も示し、「１００％有効な攻撃だ」と強調した。 ウク</description>
+      <pubDate>Tue, 22 Dec 2026 13:41:00 GMT</pubDate>
     </item>
     <item>
       <title>北朝鮮関与疑われるハッカーの「暗号資産」窃取、過去最悪１・３兆円相当…核・ミサイル開発の資金源か</title>
@@ -33,20 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261222-GYT1T00399/</guid>
       <description>【読売新聞】 ウクライナのウォロディミル・ゼレンスキー大統領は２１日、南部ザポリージャに対するロシア軍の攻撃が激化しているとＳＮＳで明らかにした。ニュースサイト「ウクライナ・プラウダ」によると、一帯では１４日から約１週間で５２００回</description>
       <pubDate>Tue, 22 Dec 2026 11:44:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>イラン「革命防衛隊」、クウェートにある米軍「パトリオット」配備地点をミサイル攻撃か…被害不明</title>
-      <link>https://www.yomiuri.co.jp/world/20261222-GYT1T00360/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261222-GYT1T00360/</guid>
-      <description>【読売新聞】 【テヘラン＝吉形祐司】イランの精鋭軍事組織「革命防衛隊」は２２日、クウェートの基地にある米軍の地対空ミサイルシステム「パトリオット」の配備地点をミサイルで攻撃したと発表した。クウェート軍は迎撃態勢をとったと明らかにした</description>
-      <pubDate>Tue, 22 Dec 2026 09:58:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ベトナム戦争映画「脱・英雄」、リアルな姿描き大ヒット…党規制下で表現模索し「転換点」と評価</title>
-      <link>https://www.yomiuri.co.jp/world/20261222-GYT1T00031/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261222-GYT1T00031/</guid>
-      <description>【読売新聞】 ベトナム戦争を生き抜いた人々の苦しみや悲しみといったリアルな姿を描いた映画「トンネル 暗闇の中の太陽」が日本で上映されている。共産党一党支配が続くベトナムでは法律で映画の内容が規制され、従来の戦争映画は兵士を英雄視する</description>
-      <pubDate>Mon, 21 Dec 2026 20:00:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -89,6 +89,20 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>イラン「革命防衛隊」、クウェートにある米軍「パトリオット」配備地点をミサイル攻撃か…被害不明</title>
+      <link>https://www.yomiuri.co.jp/world/20261222-GYT1T00360/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261222-GYT1T00360/</guid>
+      <description>【読売新聞】 【テヘラン＝吉形祐司】イランの精鋭軍事組織「革命防衛隊」は２２日、クウェートの基地にある米軍の地対空ミサイルシステム「パトリオット」の配備地点をミサイルで攻撃したと発表した。クウェート軍は迎撃態勢をとったと明らかにした</description>
+      <pubDate>Tue, 22 Dec 2026 09:58:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ベトナム戦争映画「脱・英雄」、リアルな姿描き大ヒット…党規制下で表現模索し「転換点」と評価</title>
+      <link>https://www.yomiuri.co.jp/world/20261222-GYT1T00031/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261222-GYT1T00031/</guid>
+      <description>【読売新聞】 ベトナム戦争を生き抜いた人々の苦しみや悲しみといったリアルな姿を描いた映画「トンネル 暗闇の中の太陽」が日本で上映されている。共産党一党支配が続くベトナムでは法律で映画の内容が規制され、従来の戦争映画は兵士を英雄視する</description>
+      <pubDate>Mon, 21 Dec 2026 20:00:00 GMT</pubDate>
     </item>
     <item>
       <title>共産党による監督能力がＡＩ産業の急速な成長に追いついていない…習近平氏、上海市トップ失脚の一因か</title>
@@ -243,20 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261220-GYT1T00150/</guid>
       <description>【読売新聞】 【ワシントン＝栗山紘尚】米国防総省当局者は１９日、日本政府が１８日に閣議決定した国家安全保障戦略など安保３文書を巡り、日本に防衛費の増額を改めて求める「補足声明」を発表した。全面的に肯定的な評価を打ち出した声明を修正し</description>
       <pubDate>Sun, 20 Dec 2026 08:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>韓国がアメリカの投資圧力に直面、半導体分野の投資・エネルギー追加購入を協議へ…米韓首脳会談</title>
-      <link>https://www.yomiuri.co.jp/world/20261220-GYT1T00011/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261220-GYT1T00011/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Sat, 19 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>バンス米副大統領が演説中、「お断りだ」「戦争終わらせろ」と激しいやじ…壇上から声荒らげる</title>
-      <link>https://www.yomiuri.co.jp/world/20261220-GYT1T00088/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261220-GYT1T00088/</guid>
-      <description>【読売新聞】 【ワシントン＝中根圭一】米国のバンス副大統領は１９日、西部アリゾナ州フェニックスで開かれた保守系団体「ターニング・ポイントＵＳＡ」の年次大会で演説し、一部参加者から「バンスはお断りだ」「戦争を終わらせろ」などと激しいや</description>
-      <pubDate>Sun, 20 Dec 2026 03:19:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
