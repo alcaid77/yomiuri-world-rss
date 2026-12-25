@@ -5,13 +5,27 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:20:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:01:19 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>ウクライナを支援するフィンランドに「無人飛行物体」、ロシアの巡航ミサイルか…空軍が撃墜</title>
+      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00015/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00015/</guid>
+      <description>【読売新聞】 フィンランドのアレクサンデル・ストゥッブ大統領は２５日の記者会見で、領空侵犯があったとして空軍が２３日に撃墜した「無人飛行物体」がロシアの巡航ミサイル「Ｋｈ１０１」である可能性が高いとの見方を示した。 ストゥッブ氏は「</description>
+      <pubDate>Fri, 25 Dec 2026 15:53:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ＮＹ州が大型データセンターの建設規制延長、来年末まで…知事「住民が意見を言えるようにしなければ」</title>
+      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00144/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00144/</guid>
+      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米ニューヨーク州のキャシー・ホークル知事は２４日、大型データセンター（ＤＣ）の建設規制を強化する法案に署名したと発表した。新規建設の許可停止期間は半年間延長され、２０２７年末までとなる。 同州</description>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
     </item>
     <item>
       <title>「パトリオット」迎撃用ミサイル、米国がウクライナに供与へ…トランプ氏「ばかげた状況だ」とも</title>
@@ -33,20 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00089/</guid>
       <description>【読売新聞】 ロシア外務省は２４日、日本企業の幹部１６人の入国を無期限で禁止すると発表した。ウクライナを支援する企業が中心で、同国に迎撃用無人機（ドローン）を供給している「テラドローン」（東京）の徳重徹社長らが含まれている。ウクライ</description>
       <pubDate>Fri, 25 Dec 2026 01:48:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>プーチン氏、ウクライナとのクリスマス一時停戦「おおむね順守されている」</title>
-      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00092/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00092/</guid>
-      <description>【読売新聞】 ロシアのプーチン大統領は２４日、クリスマスに合わせて発効したウクライナとの４８時間の一時停戦について「おおむね順守されている」との認識を示した。プーチン氏は、小さな停戦違反はあるが「重要な意味はない」と述べ、問題視しな</description>
-      <pubDate>Fri, 25 Dec 2026 01:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏、半導体輸出規制法案に「署名するつもり」…日本企業にも影響の可能性</title>
-      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00071/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00071/</guid>
-      <description>【読売新聞】 【ワシントン＝上村健太】米議会の上下両院で可決された先端半導体の輸出管理を強化する法案について、トランプ大統領は２４日、成立に必要な署名を行う意向を明らかにした。米ＮＢＣテレビの電話インタビューに「多くの問題を引き起こ</description>
-      <pubDate>Thu, 24 Dec 2026 22:03:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -91,11 +91,18 @@
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
     </item>
     <item>
-      <title>ＮＹ州 ＤＣ建設規制延長 来年末まで 対象施設も拡大</title>
-      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00144/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00144/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <title>プーチン氏、ウクライナとのクリスマス一時停戦「おおむね順守されている」</title>
+      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00092/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00092/</guid>
+      <description>【読売新聞】 ロシアのプーチン大統領は２４日、クリスマスに合わせて発効したウクライナとの４８時間の一時停戦について「おおむね順守されている」との認識を示した。プーチン氏は、小さな停戦違反はあるが「重要な意味はない」と述べ、問題視しな</description>
+      <pubDate>Fri, 25 Dec 2026 01:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>トランプ氏、半導体輸出規制法案に「署名するつもり」…日本企業にも影響の可能性</title>
+      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00071/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00071/</guid>
+      <description>【読売新聞】 【ワシントン＝上村健太】米議会の上下両院で可決された先端半導体の輸出管理を強化する法案について、トランプ大統領は２４日、成立に必要な署名を行う意向を明らかにした。米ＮＢＣテレビの電話インタビューに「多くの問題を引き起こ</description>
+      <pubDate>Thu, 24 Dec 2026 22:03:00 GMT</pubDate>
     </item>
     <item>
       <title>紹興酒が本場・中国で復権の兆し、若者取り込み・高級路線開拓…日本での普及にも力</title>
@@ -250,13 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261223-GYT1T00017/</guid>
       <description>【読売新聞】</description>
       <pubDate>Tue, 22 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>クリント・イーストウッドさん死去、９６歳…「ダーティハリー」主演や「硫黄島からの手紙」で監督</title>
-      <link>https://www.yomiuri.co.jp/world/20261223-GYT1T00112/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261223-GYT1T00112/</guid>
-      <description>【読売新聞】 【ロサンゼルス＝増田知基】映画「ダーティハリー」シリーズの主演や、太平洋戦争中の戦闘を描いた「硫黄島からの手紙」を監督したことなどで知られるクリント・イーストウッドさんが２２日、米カリフォルニア州の自宅で死去した。９６</description>
-      <pubDate>Wed, 23 Dec 2026 02:21:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
