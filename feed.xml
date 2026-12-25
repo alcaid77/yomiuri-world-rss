@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:38:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:09:39 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>トランプ氏、キューバへの武力行使は「数週間以内に判断」…カリブ海では米軍が海上・水陸両用訓練</title>
+      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00142/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00142/</guid>
+      <description>【読売新聞】 【ワシントン＝上村健太】米国のトランプ大統領は２４日、キューバに対する軍事行動の必要性を「数週間以内に判断する」と述べた。米ＮＢＣテレビの電話インタビューに答えた。米メディアは今月、米国によるキューバへの武力行使の計画</description>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ロシア、日本企業幹部１６人の入国を無期限禁止…民間によるウクライナ支援に圧力か</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00041/</guid>
       <description>【読売新聞】 日本の中華料理では定番の中国酒である紹興酒の生産が、低迷期を経て足元で持ち直している。業界が乗り出した若者の取り込みと高級路線開拓の効果が出始めた形だ。最大の輸出先である日本での普及にも活路を見いだしている。（上海支局</description>
       <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ロシア、日本企業幹部１６人の入国を無期限禁止に…ドローンやサイバーセキュリティー関連企業など</title>
-      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00066/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00066/</guid>
-      <description>【読売新聞】 ロシア外務省は２４日、ウクライナ侵略を受けて日本政府が発動している対露制裁への対抗措置として、日本企業の幹部１６人の入国を無期限禁止すると発表した。ウクライナを支援する企業が中心で、同国に迎撃用無人機（ドローン）を供給</description>
-      <pubDate>Thu, 24 Dec 2026 18:50:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -98,13 +98,6 @@
       <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>キューバ攻撃「数週間内判断」 トランプ氏</title>
-      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00142/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00142/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>国連暫定総長 ポラード氏 後任選び、なお不透明…安保理任命</title>
       <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00033/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00033/</guid>
@@ -117,6 +110,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00035/</guid>
       <description>【読売新聞】</description>
       <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ロシア、日本企業幹部１６人の入国を無期限禁止に…ドローンやサイバーセキュリティー関連企業など</title>
+      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00066/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00066/</guid>
+      <description>【読売新聞】 ロシア外務省は２４日、ウクライナ侵略を受けて日本政府が発動している対露制裁への対抗措置として、日本企業の幹部１６人の入国を無期限禁止すると発表した。ウクライナを支援する企業が中心で、同国に迎撃用無人機（ドローン）を供給</description>
+      <pubDate>Thu, 24 Dec 2026 18:50:00 GMT</pubDate>
     </item>
     <item>
       <title>中国の人権派弁護士・周世鋒氏が一時警察に連行、「政府非公認」の教会支援の準備が関係か</title>
