@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:11:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:57:21 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>ソ連崩壊から３５年、プーチン氏描く「大国復活」には程遠く…経済低迷や旧ソ連諸国のロシア離れ進む</title>
+      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00475/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00475/</guid>
+      <description>【読売新聞】 １９９１年のソ連崩壊から２５日で３５年がたった。ロシアのプーチン大統領は、国際社会で米中に並ぶ主要プレーヤーとして立ち回ろうと躍起となり、ソ連時代を再評価することで国内の引き締めを図る。ただ、ウクライナ侵略で経済の低迷</description>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ウクライナを支援するフィンランドに「無人飛行物体」、ロシアの巡航ミサイルか…空軍が撃墜</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00142/</guid>
       <description>【読売新聞】 【ワシントン＝上村健太】米国のトランプ大統領は２４日、キューバに対する軍事行動の必要性を「数週間以内に判断する」と述べた。米ＮＢＣテレビの電話インタビューに答えた。米メディアは今月、米国によるキューバへの武力行使の計画</description>
       <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ロシア、日本企業幹部１６人の入国を無期限禁止…民間によるウクライナ支援に圧力か</title>
-      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00089/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00089/</guid>
-      <description>【読売新聞】 ロシア外務省は２４日、日本企業の幹部１６人の入国を無期限で禁止すると発表した。ウクライナを支援する企業が中心で、同国に迎撃用無人機（ドローン）を供給している「テラドローン」（東京）の徳重徹社長らが含まれている。ウクライ</description>
-      <pubDate>Fri, 25 Dec 2026 01:48:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -89,6 +89,55 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/nieman/20260513-GYT1T00120/</guid>
       <description>【読売新聞】 ニューヨークで４月、報道機関でのＡＩ（人工知能）対策をめぐる初のストライキが行われた。組合幹部らは「ＡＩとの対立は今後、より深まる」と懸念を語った。 ４月のとある水曜日、全米最大級の非営利報道機関「プロパブリカ」の労働</description>
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>米が「新サイバー戦略」 本土防衛・中国抑止 最優先</title>
+      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00046/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00046/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>キーウ 短い静寂 クリスマス停戦 一部で停電も</title>
+      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00047/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00047/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ベネズエラ地震半年 不明家族の捜索 今も…倒壊の建物、撤去進まず</title>
+      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00049/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00049/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>米、キューバに軍事圧力 攻撃判断「数週間以内」…キューバ大統領「地獄見る」</title>
+      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00052/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00052/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>トランプ氏 半導体規制法 署名へ…成立見通し 中国反発 報復示唆</title>
+      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00027/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00027/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>外務省人事（２５日）</title>
+      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00462/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00462/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ロシア、日本企業幹部１６人の入国を無期限禁止…民間によるウクライナ支援に圧力か</title>
+      <link>https://www.yomiuri.co.jp/world/20261225-GYT1T00089/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261225-GYT1T00089/</guid>
+      <description>【読売新聞】 ロシア外務省は２４日、日本企業の幹部１６人の入国を無期限で禁止すると発表した。ウクライナを支援する企業が中心で、同国に迎撃用無人機（ドローン）を供給している「テラドローン」（東京）の徳重徹社長らが含まれている。ウクライ</description>
+      <pubDate>Fri, 25 Dec 2026 01:48:00 GMT</pubDate>
     </item>
     <item>
       <title>プーチン氏、ウクライナとのクリスマス一時停戦「おおむね順守されている」</title>
@@ -208,55 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261224-GYT1T00023/</guid>
       <description>【読売新聞】</description>
       <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ウクライナ駐英大使 退任 ゼレンスキー氏と対立必至…人事方針</title>
-      <link>https://www.yomiuri.co.jp/world/20261224-GYT1T00024/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261224-GYT1T00024/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>露ウクライナ一時停戦へ 第１弾、２４日から 実現は不透明</title>
-      <link>https://www.yomiuri.co.jp/world/20261224-GYT1T00025/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261224-GYT1T00025/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>韓国 学生が抗議集会 大法院長弾劾訴追 与党に危機感</title>
-      <link>https://www.yomiuri.co.jp/world/20261224-GYT1T00027/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261224-GYT1T00027/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>イラン攻撃計画なし 確認 米イスラエル首脳会談 出口戦略へ「共同チーム」</title>
-      <link>https://www.yomiuri.co.jp/world/20261224-GYT1T00029/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261224-GYT1T00029/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>アメリカのグラス駐日大使「日本は侵略を抑止し、この極めて重要な地域の安定を守る中核を担う決意示した」…安保３文書の改定で寄稿</title>
-      <link>https://www.yomiuri.co.jp/world/20261223-GYT1T00409/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261223-GYT1T00409/</guid>
-      <description>【読売新聞】 米国のジョージ・グラス駐日大使が、国家安全保障戦略など安保３文書の改定を日本政府が閣議決定したことを受け、読売新聞に寄稿した。 平和は決して当然のものではない。その維持には、たゆまぬコミットメント（関与）と最先端の能力</description>
-      <pubDate>Wed, 23 Dec 2026 13:11:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ホワイトハウス隣接の建物、トランプ氏次男の財団に売却…評価額の４分の１に満たない金額に「一族の私腹肥やす行為」</title>
-      <link>https://www.yomiuri.co.jp/world/20261223-GYT1T00319/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261223-GYT1T00319/</guid>
-      <description>【読売新聞】 【ワシントン＝中根圭一】米国のトランプ大統領は２２日、ホワイトハウスに隣接する米国赤十字社本部の建物を次男のエリック氏が運営する大統領図書館財団に売却する契約を締結したとＳＮＳで発表した。米紙ワシントン・ポストによると</description>
-      <pubDate>Wed, 23 Dec 2026 10:36:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>北朝鮮、金正恩氏の演説で核強化路線の維持を強調…米朝の対話再開には含み</title>
-      <link>https://www.yomiuri.co.jp/world/20261223-GYT1T00017/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261223-GYT1T00017/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Tue, 22 Dec 2026 20:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
