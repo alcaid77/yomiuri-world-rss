@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:59:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:15:57 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>ペルーで相次ぐ土砂崩れ、史上最強レベルのエルニーニョ現象原因か…大統領も訪米取りやめ</title>
+      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00218/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00218/</guid>
+      <description>【読売新聞】 南米ペルーで土砂崩れが相次いでいる。主要紙エル・コメルシオなどによると、南東部サンガバン地区では大雨による大規模な土砂崩れで、２５日までに少なくとも７３人が死亡した。政府は、海面水温が平年より高い状態が続く「エルニーニ</description>
+      <pubDate>Sat, 26 Dec 2026 10:23:00 GMT</pubDate>
     </item>
     <item>
       <title>ソ連崩壊から３５年、プーチン氏描く「大国復活」には程遠く…経済低迷や旧ソ連諸国のロシア離れ進む</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00015/</guid>
       <description>【読売新聞】 フィンランドで２３日、自国への領空侵犯があったとして空軍が飛翔体を撃墜した。アレクサンデル・ストゥッブ大統領は、国境を接するロシアの巡航ミサイル「Ｋｈ１０１」である可能性が高いとの見方を示した。 ストゥッブ氏は２５日の</description>
       <pubDate>Fri, 25 Dec 2026 15:53:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ペルーの土砂崩れで７３人死亡、幹線道路の車とバスが巻き込まれ３１人不明…エルニーニョ現象の影響か</title>
-      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00119/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00119/</guid>
-      <description>【読売新聞】 ペルー南東部のサンガバン地区で大雨による大規模な土砂崩れが起き、主要紙エル・コメルシオは、２５日の時点で少なくとも７３人が死亡したと伝えた。ペルー政府は、海面水温が高い状態が続く「エルニーニョ現象」が原因だとみている。</description>
-      <pubDate>Sat, 26 Dec 2026 03:30:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -96,6 +96,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00130/</guid>
       <description>【読売新聞】</description>
       <pubDate>Sat, 26 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ペルーの土砂崩れで７３人死亡、幹線道路の車とバスが巻き込まれ３１人不明…エルニーニョ現象の影響か</title>
+      <link>https://www.yomiuri.co.jp/world/20261226-GYT1T00119/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261226-GYT1T00119/</guid>
+      <description>【読売新聞】 ペルー南東部のサンガバン地区で大雨による大規模な土砂崩れが起き、主要紙エル・コメルシオは、２５日の時点で少なくとも７３人が死亡したと伝えた。ペルー政府は、海面水温が高い状態が続く「エルニーニョ現象」が原因だとみている。</description>
+      <pubDate>Sat, 26 Dec 2026 03:30:00 GMT</pubDate>
     </item>
     <item>
       <title>米が「新サイバー戦略」 本土防衛・中国抑止 最優先</title>
@@ -248,13 +255,6 @@
       <title>国連が暫定総長を任命、任期２か月…女性初ポラード氏</title>
       <link>https://www.yomiuri.co.jp/world/20261224-GYT1T00114/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261224-GYT1T00114/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>キーウ 希望の光</title>
-      <link>https://www.yomiuri.co.jp/world/20261224-GYT1T00111/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261224-GYT1T00111/</guid>
       <description>【読売新聞】</description>
       <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
     </item>
