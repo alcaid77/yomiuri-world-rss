@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:57:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:25:45 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>イエメンの反政府勢力フーシ、紅海南部に機雷敷設か…サウジ主導有志連合軍が２６個除去と発表</title>
+      <link>https://www.yomiuri.co.jp/world/20270101-GYT1T00049/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20270101-GYT1T00049/</guid>
+      <description>【読売新聞】 イエメン内戦に介入するサウジアラビア主導の有志連合軍は１２月３１日、紅海南部で機雷２６個を発見し、除去したと発表した。イエメンの反政府勢力フーシが「国際航路で意図的に敷設した」として、注意を呼びかけている。 紅海は欧州</description>
+      <pubDate>Thu, 31 Dec 2026 17:08:00 GMT</pubDate>
     </item>
     <item>
       <title>イランへの本格的な戦闘再開を検討か、トランプ大統領が担当閣僚らと会合</title>
@@ -28,10 +35,10 @@
       <pubDate>Thu, 31 Dec 2026 00:03:00 GMT</pubDate>
     </item>
     <item>
-      <title>ロシアとウクライナ、年末年始に合わせて４８時間の一時停戦…前回クリスマス停戦では双方が計１万３０００件の違反を主張も</title>
+      <title>ロシアとウクライナ、４８時間の一時停戦…直前に捕虜交換・ロシアは大規模攻撃実施</title>
       <link>https://www.yomiuri.co.jp/world/20261231-GYT1T00078/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261231-GYT1T00078/</guid>
-      <description>【読売新聞】 ロシアとウクライナは、年末年始に合わせ、モスクワ時間の３１日午前０時（日本時間同日午前６時）過ぎから４８時間の一時停戦に入った。両国は計３回の一時停戦で合意しており、今回はクリスマス時期の停戦に続く第２弾となる。 第１</description>
+      <description>【読売新聞】 ロシアとウクライナは、年末年始に合わせ、モスクワ時間の１２月３１日午前０時過ぎから４８時間の一時停戦に入った。両国は計３回の一時停戦で合意しており、今回はクリスマス時期の停戦に続く第２弾となる。 ロシア国防省は停戦期間</description>
       <pubDate>Wed, 30 Dec 2026 21:59:00 GMT</pubDate>
     </item>
     <item>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261230-GYT1T00230/</guid>
       <description>【読売新聞】 【広州＝遠藤信葉】香港紙・星島日報（電子版）によると、香港の警察当局は３０日、地下鉄の駅構内に爆発物と疑われるものを置いたとして、日本国籍の留学生の男（２８）を爆弾脅迫容疑で逮捕した。 報道によると、同日午前、香港地下</description>
       <pubDate>Wed, 30 Dec 2026 11:15:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>金正恩氏、日本は「地域の最も重大な安全保障上の脅威」…キューバへの軍事行動「容認できない」</title>
-      <link>https://www.yomiuri.co.jp/world/20261230-GYT1T00203/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261230-GYT1T00203/</guid>
-      <description>【読売新聞】 【ソウル＝杉木雄斗、藤原聖大】北朝鮮の朝鮮中央通信は３０日、 金正恩 （ キムジョンウン ） 朝鮮労働党総書記が２９日、最高人民会議（国会に相当）で施政演説を行ったと報じた。正恩氏はトランプ米大統領との良好な関係に言及</description>
-      <pubDate>Wed, 30 Dec 2026 10:28:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -131,6 +131,13 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261231-GYT1T00001/</guid>
       <description>【読売新聞】 【エルサレム＝水野翔太】イスラエルのガディ・アイゼンコット首相の就任で、民間施設攻撃を是とする同国軍の戦闘指針「ダヒヤ・ドクトリン」が注目を集めている。指針を確立させたのが、２０年前に北部司令官としてレバノンの親イラン</description>
       <pubDate>Wed, 30 Dec 2026 15:50:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>金正恩氏、日本は「地域の最も重大な安全保障上の脅威」…キューバへの軍事行動「容認できない」</title>
+      <link>https://www.yomiuri.co.jp/world/20261230-GYT1T00203/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261230-GYT1T00203/</guid>
+      <description>【読売新聞】 【ソウル＝杉木雄斗、藤原聖大】北朝鮮の朝鮮中央通信は３０日、 金正恩 （ キムジョンウン ） 朝鮮労働党総書記が２９日、最高人民会議（国会に相当）で施政演説を行ったと報じた。正恩氏はトランプ米大統領との良好な関係に言及</description>
+      <pubDate>Wed, 30 Dec 2026 10:28:00 GMT</pubDate>
     </item>
     <item>
       <title>中国軍事演習に揚陸機能のある新たな船舶、台湾上陸能力向上の可能性…米国防総省が警戒</title>
@@ -250,13 +257,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261229-GYT1T00248/</guid>
       <description>【読売新聞】 【北京＝東慶一郎】米国によるキューバ攻撃を巡り、中国の 王毅 （ ワンイー ） 外相（共産党政治局員）は２９日、北京で開かれた外交関連のシンポジウムで「武力行使に反対し、国際法に公然と違反する行為を非難する」と述べ、キ</description>
       <pubDate>Tue, 29 Dec 2026 14:02:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>フィンランドで撃墜された飛翔体はロシアのミサイル、プーチン氏が過失認める…「技術的な不具合」強調</title>
-      <link>https://www.yomiuri.co.jp/world/20261229-GYT1T00223/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261229-GYT1T00223/</guid>
-      <description>【読売新聞】 ロシアのプーチン大統領は２８日、フィンランドのアレクサンデル・ストゥッブ大統領と電話で会談し、２３日に同国領空を侵犯して撃墜された 飛翔 （ ひしょう ） 体がロシアの巡航ミサイルと認めた。「技術的な不具合」が原因で予</description>
-      <pubDate>Tue, 29 Dec 2026 11:29:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
