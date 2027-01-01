@@ -5,13 +5,20 @@
     <link>https://www.yomiuri.co.jp/world/</link>
     <description>読売新聞 国际新闻栏目</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:47:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:21:46 GMT</lastBuildDate>
     <item>
       <title>大統領選挙2024開票速報</title>
       <link>https://www.yomiuri.co.jp/world/uspresident/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/uspresident/</guid>
       <description>【読売新聞】2024年のアメリカ大統領選挙の特集ページです。トランプ氏とハリス氏の戦いをめぐるニュースや候補者の顔ぶれ、選挙の仕組みや日程などをわかりやすく伝えます。</description>
       <pubDate>Thu, 26 Oct 2023 06:13:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>台湾の頼総統、中台統一攻勢を強める中国に「中台は平和の現状を維持する責任がある」と呼びかけ</title>
+      <link>https://www.yomiuri.co.jp/world/20270101-GYT1T00134/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20270101-GYT1T00134/</guid>
+      <description>【読売新聞】 【台北＝竹内誠一郎】台湾の頼清徳総統は１日、恒例の新年談話で、中台統一攻勢を強める中国に対し、「中台はともに、人々の生活の福祉を念頭に置き、平和の現状を維持していく責任がある」と呼びかけた。 中国の習近平国家主席が昨年</description>
+      <pubDate>Fri, 01 Jan 2027 06:08:00 GMT</pubDate>
     </item>
     <item>
       <title>トランプ大統領、キューバ無人機が自らの邸宅を「標的にする可能性ある」と情報を得ていたと明かす</title>
@@ -40,13 +47,6 @@
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261231-GYT1T00082/</guid>
       <description>【読売新聞】 【ワシントン＝阿部真司】米ＣＮＮなどは３０日、トランプ大統領が２９日付の書簡で、キューバ攻撃を連邦議会へ正式に通知したと報じた。米国民を守るための限定的な措置だったとしている。 書簡でトランプ氏は、キューバの攻撃用無人</description>
       <pubDate>Thu, 31 Dec 2026 00:03:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ロシアとウクライナ、４８時間の一時停戦…直前に捕虜交換・ロシアは大規模攻撃実施</title>
-      <link>https://www.yomiuri.co.jp/world/20261231-GYT1T00078/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261231-GYT1T00078/</guid>
-      <description>【読売新聞】 ロシアとウクライナは、年末年始に合わせ、モスクワ時間の１２月３１日午前０時過ぎから４８時間の一時停戦に入った。両国は計３回の一時停戦で合意しており、今回はクリスマス時期の停戦に続く第２弾となる。 ロシア国防省は停戦期間</description>
-      <pubDate>Wed, 30 Dec 2026 21:59:00 GMT</pubDate>
     </item>
     <item>
       <title />
@@ -91,6 +91,20 @@
       <pubDate>Wed, 20 May 2026 05:30:00 GMT</pubDate>
     </item>
     <item>
+      <title>トランプ氏は２０２７年も強硬継続へ…内政行き詰まり、軍事的な傾斜強め世界を振り回す可能性</title>
+      <link>https://www.yomiuri.co.jp/world/20270101-GYT1T00026/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20270101-GYT1T00026/</guid>
+      <description>【読売新聞】</description>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ＮＹのタイムズスクエアで「ハッピーニューイヤー」、平和や健康など願う紙吹雪舞う</title>
+      <link>https://www.yomiuri.co.jp/world/20270101-GYT1T00137/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20270101-GYT1T00137/</guid>
+      <description>【読売新聞】 【ニューヨーク＝山本貴徳】米ニューヨークの観光名所タイムズスクエアで２０２６年１２月３１日から２７年１月１日未明にかけ、恒例の年越しイベントが開かれた。会場には多くの人が詰めかけ、新年を祝った。 年越しの１分前から、直</description>
+      <pubDate>Fri, 01 Jan 2027 06:27:00 GMT</pubDate>
+    </item>
+    <item>
       <title>キューバ攻撃 議会通知…トランプ氏 「脅威から守るため」主張</title>
       <link>https://www.yomiuri.co.jp/world/20270101-GYT1T00041/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20270101-GYT1T00041/</guid>
@@ -112,11 +126,11 @@
       <pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>トランプ氏、強硬継続へ 内政行き詰まり 対外、軍事傾斜も…レガシー作り視野</title>
-      <link>https://www.yomiuri.co.jp/world/20270101-GYT1T00026/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20270101-GYT1T00026/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
+      <title>ロシアとウクライナ、４８時間の一時停戦…直前に捕虜交換・ロシアは大規模攻撃実施</title>
+      <link>https://www.yomiuri.co.jp/world/20261231-GYT1T00078/</link>
+      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261231-GYT1T00078/</guid>
+      <description>【読売新聞】 ロシアとウクライナは、年末年始に合わせ、モスクワ時間の１２月３１日午前０時過ぎから４８時間の一時停戦に入った。両国は計３回の一時停戦で合意しており、今回はクリスマス時期の停戦に続く第２弾となる。 ロシア国防省は停戦期間</description>
+      <pubDate>Wed, 30 Dec 2026 21:59:00 GMT</pubDate>
     </item>
     <item>
       <title>ガザで露呈したのは人道支援の限界ではなく政治の失敗…ＵＮＲＷＡ保健局長として１６年間尽力の清田明宏医師が寄稿</title>
@@ -241,20 +255,6 @@
       <title>イスラエル ２年予算案提出 与党、政権維持狙う…不成立なら解散</title>
       <link>https://www.yomiuri.co.jp/world/20261230-GYT1T00040/</link>
       <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261230-GYT1T00040/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Tue, 29 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>大法院長弾劾理由 補足要求 韓国憲法裁…４９大学、非難決議採択</title>
-      <link>https://www.yomiuri.co.jp/world/20261230-GYT1T00054/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261230-GYT1T00054/</guid>
-      <description>【読売新聞】</description>
-      <pubDate>Tue, 29 Dec 2026 20:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏 台湾と中国「同一視表現」波紋…米歴代政権と政策逸脱可能性</title>
-      <link>https://www.yomiuri.co.jp/world/20261230-GYT1T00041/</link>
-      <guid isPermaLink="true">https://www.yomiuri.co.jp/world/20261230-GYT1T00041/</guid>
       <description>【読売新聞】</description>
       <pubDate>Tue, 29 Dec 2026 20:00:00 GMT</pubDate>
     </item>
